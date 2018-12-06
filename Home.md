@@ -9,6 +9,8 @@ Theer development
 [Primer doc](https://primer.github.io/storybook/)  
 [Hugo Code - Chroma](https://xyproto.github.io/splash/docs/longer/all.html)  
 
+上は古いメモ．
+
 # Primer CSS
 https://github.com/primer/primer  
 https://github.com/primer/  
