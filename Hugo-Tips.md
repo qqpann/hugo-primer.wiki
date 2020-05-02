@@ -1,0 +1,1 @@
+Hugo tips for the theme users, oriented by purposes.
